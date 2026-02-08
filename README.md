@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > **Status:** Beta (v0.1.0)
-> **Try it:** [https://wheels.log](https://wheels.log) (Replace with your Netlify link)
+> **Try it:** https://wheels-log.netlify.app
 
 A free, privacy-focused dashboard for tracking "The Wheel" options trading strategy. No login required, data stays in your browser.
 
@@ -51,7 +51,7 @@ Built with modern web tech:
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/wheels.log.git
+git clone https://github.com/Nirmal-RJ/Wheels.Log.git
 
 # Install dependencies
 npm install
